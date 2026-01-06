@@ -475,34 +475,6 @@ Terminal Input → PTY Write → Shell Execution → Output Stream
 - Kubernetes errors: HTTP 500 responses with error messages
 - S3 operations: Error logging, no retry mechanism
 
-## Limitations & Known Issues
-
-1. **Security**:
-   - CORS allows all origins (`origin: "*"`)
-   - No authentication/authorization implemented
-   - AWS credentials in environment variables (not secrets)
-
-2. **Scalability**:
-   - No auto-scaling configured
-   - No resource cleanup automation
-   - Single replica deployments
-
-3. **Data Management**:
-   - Full file sync on every save (inefficient for large files)
-   - No file versioning or history
-   - No conflict resolution for concurrent edits
-
-4. **Features**:
-   - No file creation/deletion UI
-   - No directory creation UI
-   - No application logs viewing
-   - Limited language support (Node.js, Python only)
-
-5. **Infrastructure**:
-   - Hardcoded ingress hostnames
-   - No SSL/TLS termination configured
-   - Resource limits not optimized
-
 ## Notes
 
 - All backend services use TypeScript with strict type checking
